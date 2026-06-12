@@ -1,2 +1,2 @@
 # Cara
-Cara is an e-commerce website.
+Cara is an e-commerce webite.
